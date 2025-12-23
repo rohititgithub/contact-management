@@ -1,0 +1,15 @@
+.container {
+    width: 400px;
+    margin: auto;
+}
+
+input,
+textarea {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+}
